@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRTech - Premium LMS Solutions for Educators</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --dark-blue: #0A2463;
+            --mustard: #DAA520;
+            --orange: #FF7F11;
+            --purple: #7B3FE4;
+            --white: #FFFFFF;
+            --light-bg: #FBFAFF;
+            --gradient: linear-gradient(135deg, var(--purple), var(--orange));
+            --gradient-2: linear-gradient(135deg, var(--dark-blue), var(--purple));
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            background-color: var(--light-bg);
+            color: var(--dark-blue);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 16px 36px;
+            background: var(--gradient);
+            color: var(--white);
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(123, 63, 228, 0.3);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 1rem;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(123, 63, 228, 0.4);
+        }
+        
+        .btn-secondary {
+            background: var(--mustard);
+            box-shadow: 0 4px 15px rgba(218, 165, 32, 0.3);
+        }
+        
+        .btn-secondary:hover {
+            box-shadow: 0 10px 25px rgba(218, 165, 32, 0.4);
+        }
+        
+        section {
+            padding: 100px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 2.8rem;
+            color: var(--dark-blue);
+            font-weight: 800;
+            position: relative;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 5px;
+            background: var(--mustard);
+            border-radius: 5px;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            margin-bottom: 60px;
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            color: #555;
+        }
+        
+        /* Header Styles */
+        header {
+            background: var(--dark-blue);
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-text {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--white);
+        }
+        
+        .logo-dot {
+            color: var(--mustard);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 30px;
+        }
+        
+        nav ul li a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+            font-size: 1.1rem;
+        }
+        
+        nav ul li a:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: var(--mustard);
+            border-radius: 3px;
+            transition: all 0.3s ease;
+        }
+        
+        nav ul li a:hover {
+            color: var(--mustard);
+        }
+        
+        nav ul li a:hover:after {
+            width: 100%;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(10, 36, 99, 0.85), rgba(10, 36, 99, 0.9)), url('https://images.unsplash.com/photo-1524178232400-38d816f003ae?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1771&q=80') no-repeat center center/cover;
+            color: var(--white);
+            padding: 150px 0 100px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero h1 {
+            font-size: 3.8rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .hero h1 span {
+            color: var(--mustard);
+            font-weight: 800;
+        }
+        
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+        
+        .counter {
+            display: flex;
+            justify-content: center;
+            margin: 60px 0 30px;
+            flex-wrap: wrap;
+        }
+        
+        .counter-item {
+            margin: 15px 30px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 25px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            min-width: 180px;
+        }
+        
+        .counter-number {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: var(--mustard);
+            margin-bottom: 10px;
+        }
+        
+        .counter-text {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        /* Live Notification */
+        .live-notification {
+            background: var(--orange);
+            color: var(--white);
+            padding: 15px;
+            border-radius: 8px;
+            margin: 30px auto;
+            max-width: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(255, 127, 17, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(255, 127, 17, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 127, 17, 0); }
+        }
+        
+        .live-dot {
+            width: 12px;
+            height: 12px;
+            background: var(--white);
+            border-radius: 50%;
+            margin-right: 10px;
+            animation: blink 1.5s infinite;
+        }
+        
+        @keyframes blink {
+            0% { opacity: 1; }
+            50% { opacity: 0.3; }
+            100% { opacity: 1; }
+        }
+        
+        .buyer-notification {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 50px;
+            padding: 12px 25px;
+            margin: 15px auto;
+            max-width: 400px;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            animation: slideIn 0.5s ease;
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        
+        .buyer-avatar {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-right: 12px;
+            background: var(--purple);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+        }
+        
+        /* Benefits Section */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .benefit-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            text-align: center;
+            border: 1px solid rgba(0, 0, 0, 0.03);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .benefit-card:after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: var(--gradient);
+            transition: all 0.3s ease;
+        }
+        
+        .benefit-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+        
+        .benefit-card:hover:after {
+            width: 100%;
+            opacity: 0.05;
+        }
+        
+        .benefit-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--gradient-2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            color: var(--white);
+            font-size: 2rem;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .benefit-card h3 {
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+            color: var(--dark-blue);
+            position: relative;
+            z-index: 2;
+        }
+        
+        .benefit-card p {
+            position: relative;
+            z-index: 2;
+        }
+        
+        /* Video Comparison Section */
+        .video-comparison {
+            background: linear-gradient(to bottom, #f0f8ff, #fff);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .video-comparison::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80') no-repeat center center/cover;
+            opacity: 0.03;
+        }
+        
+        .comparison-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+        }
+        
+        .video-item {
+            flex: 1;
+            min-width: 300px;
+            max-width: 500px;
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .video-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .video-header {
+            padding: 20px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 1.2rem;
+            color: var(--white);
+        }
+        
+        .ad-platform .video-header {
+            background: var(--orange);
+        }
+        
+        .our-platform .video-header {
+            background: var(--purple);
+        }
+        
+        .video-placeholder {
+            height: 280px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding: 20px;
+            background: #f9f9f9;
+        }
+        
+        .video-placeholder i {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+        
+        .ad-platform .video-placeholder i {
+            color: var(--orange);
+        }
+        
+        .our-platform .video-placeholder i {
+            color: var(--purple);
+        }
+        
+        .video-features {
+            padding: 20px;
+            border-top: 1px solid #eee;
+        }
+        
+        .video-features ul {
+            list-style: none;
+        }
+        
+        .video-features li {
+            padding: 8px 0;
+            display: flex;
+            align-items: center;
+        }
+        
+        .video-features li i {
+            margin-right: 10px;
+        }
+        
+        .ad-platform .video-features li i {
+            color: var(--orange);
+        }
+        
+        .our-platform .video-features li i {
+            color: var(--purple);
+        }
+        
+        /* How It Works */
+        .how-it-works {
+            background: var(--white);
+        }
+        
+        .process-steps {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-top: 50px;
+            position: relative;
+        }
+        
+        .process-steps::before {
+            content: '';
+            position: absolute;
+            top: 80px;
+            left: 10%;
+            width: 80%;
+            height: 5px;
+            background: var(--gradient);
+            border-radius: 5px;
+            z-index: 1;
+        }
+        
+        .step {
+            flex: 1;
+            min-width: 220px;
+            text-align: center;
+            padding: 20px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .step-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--white);
+            border: 5px solid var(--dark-blue);
+            color: var(--dark-blue);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin: 0 auto 20px;
+            position: relative;
+        }
+        
+        .step h3 {
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+            color: var(--dark-blue);
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            background: linear-gradient(135deg, var(--dark-blue), var(--purple));
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .testimonials::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80') no-repeat center center/cover;
+            opacity: 0.05;
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            position: relative;
+        }
+        
+        .testimonial-text::before {
+            content: ''';
+            font-size: 5rem;
+            position: absolute;
+            top: -20px;
+            left: -10px;
+            opacity: 0.2;
+            font-family: Georgia, serif;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+        
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-right: 15px;
+            background: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: var(--purple);
+            background: var(--white);
+        }
+        
+        .author-info h4 {
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        
+        /* CTA Section */
+        .cta {
+            text-align: center;
+            background: linear-gradient(rgba(10, 36, 99, 0.9), rgba(10, 36, 99, 0.9)), url('https://images.unsplash.com/photo-1522881193457-37ae97c905bf?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80') no-repeat center center/cover;
+            color: var(--white);
+            padding: 100px 0;
+        }
+        
+        .cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .cta p {
+            max-width: 700px;
+            margin: 0 auto 40px;
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        /* Contact Section */
+        .contact {
+            background: var(--white);
+        }
+        
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 50px;
+        }
+        
+        .contact-info h3 {
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            color: var(--dark-blue);
+        }
+        
+        .contact-details {
+            list-style: none;
+            margin-top: 30px;
+        }
+        
+        .contact-details li {
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            font-size: 1.1rem;
+        }
+        
+        .contact-details i {
+            margin-right: 15px;
+            color: var(--dark-blue);
+            font-size: 1.5rem;
+            width: 30px;
+            text-align: center;
+        }
+        
+        .contact-form .form-group {
+            margin-bottom: 25px;
+        }
+        
+        .contact-form label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #444;
+        }
+        
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--dark-blue);
+            box-shadow: 0 0 0 3px rgba(10, 36, 99, 0.2);
+        }
+        
+        .contact-form textarea {
+            min-height: 180px;
+            resize: vertical;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark-blue);
+            color: var(--white);
+            padding: 70px 0 20px;
+        }
+        
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-col h4 {
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-col h4::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 40px;
+            height: 3px;
+            background: var(--mustard);
+            border-radius: 3px;
+        }
+        
+        .footer-col ul {
+            list-style: none;
+        }
+        
+        .footer-col ul li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-col ul li a {
+            color: #bbb;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .footer-col ul li a:hover {
+            color: var(--mustard);
+            padding-left: 5px;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #999;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .section-title {
+                font-size: 2.4rem;
+            }
+            
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            
+            nav ul {
+                display: none;
+            }
+            
+            .process-steps::before {
+                display: none;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            section {
+                padding: 80px 0;
+            }
+            
+            .hero {
+                padding: 100px 0;
+            }
+            
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .counter-item {
+                min-width: 140px;
+                padding: 15px;
+                margin: 10px;
+            }
+            
+            .counter-number {
+                font-size: 2.2rem;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+            
+            .section-subtitle {
+                font-size: 1.1rem;
+                margin-bottom: 40px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .btn {
+                padding: 12px 25px;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .benefit-card {
+                padding: 30px 20px;
+            }
+            
+            .video-item {
+                min-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <span class="logo-text">GRTECH</span><span class="logo-dot">.</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#benefits">Benefits</a></li>
+                    <li><a href="#comparison">Comparison</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <h1>Transform Teaching with <span>GRTech</span> Secure LMS</h1>
+            <p>Earn in Lakhs by teaching worldwide with our ad-free, secure learning platform designed exclusively for educators.</p>
+            <a href="#contact" class="btn">Start Teaching Today</a>
+            
+            <!-- Live Notification -->
+            <div class="live-notification">
+                <div class="live-dot"></div>
+                <span>LIVE: Educators are joining right now!</span>
+            </div>
+            
+            <!-- Buyer Notifications Container -->
+            <div id="buyer-notifications">
+                <!-- Notifications will be added here by JavaScript -->
+            </div>
+            
+            <div class="counter">
+                <div class="counter-item">
+                    <div class="counter-number" id="teacher-count">12850</div>
+                    <div class="counter-text">Teachers Joined</div>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-number" id="student-count">185230</div>
+                    <div class="counter-text">Students Reached</div>
+                </div>
+                <div class="counter-item">
+                    <div class="counter-number" id="earning-count">₹98Cr+</div>
+                    <div class="counter-text">Earnings Generated</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits">
+        <div class="container">
+            <h2 class="section-title">Why Choose GRTech LMS?</h2>
+            <p class="section-subtitle">Our secure platform helps teachers maximize earnings while providing quality education to students across the globe.</p>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Teach Worldwide</h3>
+                    <p>Reach students across India and internationally. Teach from anywhere and expand your earning potential.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Complete Security</h3>
+                    <p>Your content remains yours alone. No downloads without permission, no third-party access.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Ad-Free Experience</h3>
+                    <p>Provide distraction-free learning with no ads or third-party content interfering with your courses.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>Full Control</h3>
+                    <p>Your own LMS with no third-party interference. Complete control over your content and student data.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3>Higher Earnings</h3>
+                    <p>Earn ₹20,000 from just 20 students or scale up to 180+ students from multiple cities.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Professional Growth</h3>
+                    <p>Join thousands of teachers who have transformed their careers with our LMS platform.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Comparison Section -->
+    <section class="video-comparison" id="comparison">
+        <div class="container">
+            <h2 class="section-title">Ad-Free vs Ad-Supported Platforms</h2>
+            <p class="section-subtitle">See the difference between typical ad-supported platforms and our secure, ad-free LMS solution.</p>
+            
+            <div class="comparison-container">
+                <div class="video-item ad-platform">
+                    <div class="video-header">
+                        Typical Video Platforms
+                    </div>
+                    <div class="video-placeholder">
+                        <i class="fas fa-ad"></i>
+                        <h3>Ad-Supported Content</h3>
+                        <p>Interruptions and distractions</p>
+                    </div>
+                    <div class="video-features">
+                        <ul>
+                            <li><i class="fas fa-times-circle"></i> Ads interrupt lessons</li>
+                            <li><i class="fas fa-times-circle"></i> Limited control over content</li>
+                            <li><i class="fas fa-times-circle"></i> Third-party can remove your content</li>
+                            <li><i class="fas fa-times-circle"></i> Students can download without permission</li>
+                            <li><i class="fas fa-times-circle"></i> Revenue sharing with platform</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="video-item our-platform">
+                    <div class="video-header">
+                        GRTech Secure LMS
+                    </div>
+                    <div class="video-placeholder">
+                        <i class="fas fa-lock"></i>
+                        <h3>Ad-Free Secure Environment</h3>
+                        <p>Focused and protected learning</p>
+                    </div>
+                    <div class="video-features">
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> No ads or interruptions</li>
+                            <li><i class="fas fa-check-circle"></i> Complete content control</li>
+                            <li><i class="fas fa-check-circle"></i> Your content remains yours forever</li>
+                            <li><i class="fas fa-check-circle"></i> Download protection</li>
+                            <li><i class="fas fa-check-circle"></i> Keep 100% of your earnings</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How GRTech Works</h2>
+            <p class="section-subtitle">Setting up your online teaching business with our LMS is simple and straightforward.</p>
+            
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <h3>Sign Up</h3>
+                    <p>Register with GRTech and provide details about your teaching expertise.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-sliders-h"></i>
+                    </div>
+                    <h3>Customize LMS</h3>
+                    <p>We set up your personalized LMS according to your specific requirements.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Create Content</h3>
+                    <p>Upload your course materials, videos, and assignments to your secure LMS.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Start Teaching</h3>
+                    <p>Begin conducting classes and earning from students worldwide.</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 80px;">
+                <div style="max-width: 800px; margin: 0 auto; border-radius: 15px; overflow: hidden; box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);">
+                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80" alt="LMS Interface" style="width: 100%; display: block;">
+                </div>
+                <p style="margin-top: 20px; font-style: italic;">Our intuitive LMS interface makes online teaching effortless</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Success Stories</h2>
+            <p class="section-subtitle">Hear from teachers who have transformed their careers with GRTech.</p>
+            
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "Since joining GRTech, I've been able to reach students across 5 countries. My monthly income has increased from ₹25,000 to ₹2.5 lakhs in just 8 months! The ad-free environment makes teaching so much more professional."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Priya Sharma</h4>
+                            <p>Mathematics Educator</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "The GRTech LMS gave me complete control over my courses. I now have 120 students from India and 15 from the Middle East. Knowing my content is secure and can't be downloaded without permission gives me peace of mind."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Rahul Kapoor</h4>
+                            <p>Language Trainer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "After 14 years in traditional teaching, I was skeptical about online platforms. GRTech proved me wrong. I recovered my LMS investment in just 2 months and now earn ₹3+ lakhs monthly. The security features are exceptional."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Sunita Patel</h4>
+                            <p>Science Tutor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Transform Your Teaching Career?</h2>
+            <p>Join thousands of educators who are already earning in lakhs with our secure LMS platform. Take control of your content and maximize your earnings today.</p>
+            <a href="#contact" class="btn btn-secondary">Get Started Now</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Have questions? Our team will respond to your email within 24 hours.</p>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p>We're here to help you get started with your own secure LMS platform. Reach out to us with any questions.</p>
+                    
+                    <ul class="contact-details">
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>edunexus005@gmail.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Response within 24 hours</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-info-circle"></i>
+                            <span>We provide complete guidance on setting up your LMS</span>
+                        </li>
+                    </ul>
+                    
+                    <div style="margin-top: 40px;">
+                        <h3>Why Wait?</h3>
+                        <p>Join thousands of teachers who have transformed their careers with GRTech. Start your journey to financial freedom today.</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h4>GRTech</h4>
+                    <p>World-class online learning platform and LMS creator designed to help teachers maximize their earnings potential with secure, ad-free technology.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#benefits">Benefits</a></li>
+                        <li><a href="#comparison">Comparison</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Teaching Guide</a></li>
+                        <li><a href="#">LMS Features</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Security</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="mailto:edunexus005@gmail.com">Email Support</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Documentation</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 GRTech. All Rights Reserved. | Designed for Educators</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Counter animation
+        function animateCounter(element, target, duration) {
+            let start = 0;
+            const increment = target / (duration / 16);
+            const updateCounter = () => {
+                start += increment;
+                if (start < target) {
+                    element.innerText = Math.ceil(start).toLocaleString();
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    element.innerText = target.toLocaleString();
+                }
+            };
+            updateCounter();
+        }
+        
+        // Buyer notifications data
+        const buyers = [
+            { name: "Rajesh Kumar", location: "Mumbai", subject: "Mathematics" },
+            { name: "Priya Singh", location: "Delhi", subject: "English" },
+            { name: "Amit Patel", location: "Ahmedabad", subject: "Science" },
+            { name: "Sneha Desai", location: "Bangalore", subject: "Programming" },
+            { name: "Vikram Joshi", location: "Pune", subject: "History" },
+            { name: "Anjali Mehta", location: "Kolkata", subject: "Art" },
+            { name: "Sanjay Reddy", location: "Hyderabad", subject: "Physics" },
+            { name: "Neha Gupta", location: "Chennai", subject: "Chemistry" }
+        ];
+        
+        // Function to show random buyer notifications
+        function showBuyerNotification() {
+            const notificationContainer = document.getElementById('buyer-notifications');
+            const randomBuyer = buyers[Math.floor(Math.random() * buyers.length)];
+            
+            const notification = document.createElement('div');
+            notification.className = 'buyer-notification';
+            notification.innerHTML = `
+                <div class="buyer-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div>
+                    <strong>${randomBuyer.name}</strong> from ${randomBuyer.location} just enrolled for ${randomBuyer.subject} LMS!
+                </div>
+            `;
+            
+            notificationContainer.appendChild(notification);
+            
+            // Remove notification after 5 seconds
+            setTimeout(() => {
+                notification.remove();
+            }, 5000);
+        }
+        
+        // Start showing notifications when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            animateCounter(document.getElementById('teacher-count'), 12850, 2000);
+            animateCounter(document.getElementById('student-count'), 185230, 2000);
+            
+            // Show first notification after 1 second
+            setTimeout(() => {
+                showBuyerNotification();
+                
+                // Show subsequent notifications every 3-8 seconds
+                setInterval(showBuyerNotification, Math.floor(Math.random() * 5000) + 3000);
+            }, 1000);
+            
+            // Form submission
+            document.getElementById('contactForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Thank you for your message! Our team will contact you via email within 24 hours.');
+                this.reset();
+            });
+        });
+    </script>
+</body>
+</html>
